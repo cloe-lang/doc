@@ -5,7 +5,7 @@
   "devDependencies": {
     "@rspack/cli": "^2.3.7",
     "@rspack/core": "^2.3.7",
-    "@swc/html": "^1.16.30",
+    "@swc/html": "^1.16.31",
     "@types/jquery": "^4.0.1",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.12",
