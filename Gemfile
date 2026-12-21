@@ -2,6 +2,7 @@
 
 source 'https://rubygems.org'
 
+gem 'bigdecimal'
 gem 'jekyll'
 gem 'jekyll-octicons'
 gem 'jekyll-optional-front-matter'
