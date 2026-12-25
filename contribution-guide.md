@@ -2,11 +2,7 @@
 
 ## Prerequisites
 
-Install Go 1.8+ and rake, and then dependnecies.
-
-```shell
-rake deps
-```
+Install Go 1.26+ and rake.
 
 ## Building from source
 
@@ -26,7 +22,7 @@ rake build
 ## Other utilities
 
 - `rake format` formats all files in Go and Ruby.
-- `rake lint` lints all files in Go, Ruby and Markdown.
+- `rake lint` lints all files in Ruby.
 - `rake clean` cleans up all binaries and temporary files.
 
 For more information, see `rakefile.rb`.

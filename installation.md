@@ -1,9 +1,9 @@
 # Installation
 
-After installing Go 1.8+, get the Cloe interpreter.
+After installing Go 1.26+, get the Cloe interpreter.
 
 ```shell
-go get github.com/cloe-lang/cloe/...
+go install github.com/cloe-lang/cloe/...@latest
 ```
 
 To test the installation, write a file `main.cloe` of the content:
